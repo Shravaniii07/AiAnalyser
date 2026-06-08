@@ -1,0 +1,1 @@
+The backend refers to the server-side of an application, which handles the data and logic that users don't directly see. It's responsible for things like databases, APIs, and business logic. When you interact with an application, the frontend (what you see) communicates with the backend to retrieve or store information.

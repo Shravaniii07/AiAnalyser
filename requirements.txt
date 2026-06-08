@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+google-genai
+sentence-transformers
+chromadb
+pymupdf
+python-docx
+Pillow
+pytesseract
+python-multipart
+streamlit
+requests

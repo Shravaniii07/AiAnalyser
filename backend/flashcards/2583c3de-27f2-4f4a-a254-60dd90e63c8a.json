@@ -1,0 +1,27 @@
+[
+  {
+    "front": "What is agentic AI?",
+    "back": "Agentic AI refers to artificial intelligence systems that can autonomously perceive their environment, make decisions, and take actions to achieve specific goals with a degree of independence.",
+    "topic": "auto"
+  },
+  {
+    "front": "What are the key characteristics of an agentic AI system?",
+    "back": "Key characteristics include autonomy, proactivity, reactivity, social ability, and mobility. Autonomy means it can operate without direct human intervention. Reactivity means it can respond to changes in its environment.",
+    "topic": "auto"
+  },
+  {
+    "front": "How does agentic AI differ from traditional AI?",
+    "back": "Traditional AI often performs specific, pre-programmed tasks. Agentic AI, on the other hand, is designed to be more flexible and adaptive, able to learn and adjust its behavior to achieve goals in dynamic environments.",
+    "topic": "auto"
+  },
+  {
+    "front": "What are some examples of agentic AI in action?",
+    "back": "Examples include self-driving cars, autonomous robots in manufacturing or exploration, sophisticated chatbots that can handle complex queries, and AI assistants that can manage schedules and tasks.",
+    "topic": "auto"
+  },
+  {
+    "front": "What are the potential benefits of agentic AI?",
+    "back": "Benefits include increased efficiency and productivity, ability to perform tasks in dangerous or inaccessible environments, enhanced decision-making through data analysis, and personalized user experiences.",
+    "topic": "auto"
+  }
+]

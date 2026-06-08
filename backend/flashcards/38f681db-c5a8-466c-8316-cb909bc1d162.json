@@ -1,0 +1,27 @@
+[
+  {
+    "front": "What type of programming language is Python?",
+    "back": "Python is a high-level programming language.",
+    "topic": "auto"
+  },
+  {
+    "front": "Is Python an interpreted or compiled language?",
+    "back": "Python is an interpreted language.",
+    "topic": "auto"
+  },
+  {
+    "front": "What is one of the key design philosophies of Python?",
+    "back": "Readability and simplicity (often summarized as \"Pythonic\").",
+    "topic": "auto"
+  },
+  {
+    "front": "Name a common use case for Python.",
+    "back": "Web development, data analysis, artificial intelligence, scripting, automation.",
+    "topic": "auto"
+  },
+  {
+    "front": "What is the Python package installer called?",
+    "back": "pip (Pip Installs Packages).",
+    "topic": "auto"
+  }
+]
